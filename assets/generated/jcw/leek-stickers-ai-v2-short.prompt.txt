@@ -1,0 +1,14 @@
+Use case: precise-object-edit.
+EDIT the provided three-character sticker sheet. The user likes this character and its three deadpan expressions, but says it is MUCH TOO TALL. Change ONLY the character proportions to SHORT, COMPACT and cute. Preserve the same hand-drawn sticker style, green palette, warm-black outline thickness, subtle colored-pencil texture, thin off-white sticker rim, three-expression order and transparent background.
+
+Important: redesign proportions; do NOT simply scale down the same tall figure inside a larger canvas.
+Shorten the long pale-green torso / leaf sheath by about 55 percent. Shorten the three green leaf blades by about 45 percent. Increase the torso width only slightly, about 10–15 percent. Total character height should feel about half the original relative to the face, hands, outline and leaf spread. Face remains the same visible size, located on a short compact leaf sheath. The lower stalk should have a height only around 1.3 times its width. Keep little dangling arms and tiny stubby legs. Aim for a small, quietly slumped, cute chive sticker with a low center of gravity, NOT a long pole.
+Keep exactly THREE recognizable FLAT ribbon-like chive leaves, shorter and gently drooping. Do not turn the plant into a radish, onion, bulb, cabbage, flowerpot, bucket, shopping bag or separate-head humanoid. No swollen white belly. The leaves still read as narrow flat chive blades, not broad round leaves.
+
+Maintain EXACTLY these faces:
+LEFT: two small solid black dot eyes, short horizontal mouth, blank exhausted expression.
+CENTER: same dot eyes, barely upturned tiny closed mouth, very understated smile, not cheerful or energetic.
+RIGHT: same dot eyes, small downward mouth, one small blue sweat drop, slightly more drooping leaves.
+No eyebrows, eye highlights, blush, open mouths, raised hands, hands on hips or new gestures.
+
+Exactly three full-body stickers evenly spaced left to right on one wide sheet, same scale and baseline, no overlapping. Plenty of empty margins. Genuinely transparent alpha background, with no scenery or checkerboard baked in. No text, labels, props, UI, coins, clothes, logos or watermark.

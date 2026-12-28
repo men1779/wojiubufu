@@ -1,0 +1,8 @@
+{
+  "description": "我韭不服 - 休闲搞笑模拟炒股小游戏",
+  "setting": { "es6": true, "enhance": true, "minified": true, "urlCheck": true },
+  "compileType": "game",
+  "appid": "wx92742ed39ee2c2d6",
+  "projectname": "jiucaiwang",
+  "packOptions": { "ignore": [ { "type": "folder", "value": "web" }, { "type": "folder", "value": "tools" }, { "type": "folder", "value": "design" }, { "type": "folder", "value": "legacy" } ] }
+}

@@ -1,0 +1,9 @@
+# 保留源码与离线网页原有换行，确保重建后的单文件版本一致。
+* -text
+*.png binary
+*.jpg binary
+*.ttf binary
+*.wav binary
+/index.html linguist-generated=true
+/game/web/*.html linguist-generated=true
+/game/js/ranking.js linguist-generated=true

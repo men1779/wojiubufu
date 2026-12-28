@@ -1,0 +1,13 @@
+{
+  "name": "jiucaiwang-preview",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node tools/build-preview.mjs && vite",
+    "build": "node tools/build-preview.mjs && vite build"
+  },
+  "devDependencies": {
+    "vite": "^7.2.2"
+  }
+}
